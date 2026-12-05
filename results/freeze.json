@@ -1,0 +1,19 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T23:36:20+0530",
+ "files": {
+  "PROTOCOL.md": "8e0305fb1777ade8e7f77b07877ed78656d006f7b494906c38c40e09331cd786",
+  "environment/inputs.lock.json": "208ec639a92c21b677415f9f5a868f5bedd73a68813bc236c618ea91753b679c",
+  "environment/pyproject.toml": "e6d83fff0d6ed5ba5d66e571886300f062a09cb2591965a599be566a2e357b64",
+  "environment/uv.lock": "2de17c18db0121925951127f693d633470b69f53aa5b4a5af21d035a2712e3be",
+  "scripts/common.py": "160750405ccd31e16f50e90693b2994a66d6c7118e0296e53c49692aca374f99",
+  "scripts/dev_check.py": "d1acbd415322998c4afba2c6c46a79cad135f353ada6379275261b662dde26b3",
+  "scripts/run_baseline.py": "b07d39e742522c4c90d22f6cc4b8ee66ab9251e8be57309ce2e3ef6475e14c17",
+  "scripts/run_extension.py": "a2c8791c62b25104061a25de1f43d1e0d61b5227d45c914eb1a83ea4aaff04e7",
+  "scripts/with_receipt.py": "4683b74f0235c98a3f6e33c6f5a55f7cc8cf47f60554340fb7a05dd225546cfc",
+  "src/shirr.py": "122f65a485ab5e032ab22361a51d9a733f6731ed8ea42ff053e34a655df17101",
+  "tests/conftest.py": "91dc48e9d406953f592edf284b003fc9d9807ccf657e1241207bdb49f29c2948",
+  "tests/fixtures/figure2.json": "df0de13e58757224d3e6a3707a5c0c124c3e2e450e9068c2a60273508c537235",
+  "tests/test_shirr.py": "7938561b06706cbcbbfd4030eb0d4b0ac5110e7a46677c6dc1ba3b76144aa16f"
+ }
+}

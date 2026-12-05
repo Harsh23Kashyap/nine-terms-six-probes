@@ -1,0 +1,254 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Across the 6 held-out gallery probes, Spearman rho between the concentration index C and the 9-term maximum error is 0.543, with an exact one-sided p of 0.149 (107 of 720 rank orders).",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/decision.json#/rho_concentration",
+    "results/extension/decision.json#/p_concentration",
+    "results/extension-validation.json#/recomputed/orders_at_least_as_extreme"
+   ],
+   "display_values": [
+    "6",
+    "9",
+    "0.543",
+    "0.149",
+    "107",
+    "720"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The target fixed before the run was p of at most 0.05, which needs rho of at least 0.8286 at n = 6, so the result is inconclusive, not evidence that C and the error are unrelated.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "PROTOCOL.md#primary-endpoint",
+    "results/extension/decision.json#/verdict",
+    "results/extension-validation.json#/recomputed/verdict"
+   ],
+   "display_values": [
+    "0.05",
+    "0.8286",
+    "6"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The control predictor, the peak-to-mean ratio, reaches rho 0.143 on the same 6 probes, so C ranks the error better than the control (0.543 against 0.143).",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/decision.json#/rho_peak_to_mean",
+    "results/extension-validation.json#/recomputed/rho_peak_to_mean"
+   ],
+   "display_values": [
+    "0.143",
+    "6",
+    "0.543"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "2 of 6 held-out probes have C of at least 0.3, and 1 of those 2 met the target of halving the maximum error when the brightest 1% of solid angle is removed.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/decision.json#/mechanism_probes",
+    "results/extension/decision.json#/mechanism_pass",
+    "results/extension-validation.json#/recomputed/mechanism_probes"
+   ],
+   "display_values": [
+    "2",
+    "6",
+    "0.3",
+    "1",
+    "2",
+    "1%"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "On galileo (C 0.549) removing the brightest 1% cut the maximum error from 3.33% to 0.33%, a 90.1% drop.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/per_probe.json#/galileo/drop_fraction",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "0.549",
+    "1%",
+    "3.33%",
+    "0.33%",
+    "90.1%"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "On kitchen (C 0.371) the same removal cut the maximum error from 3.14% to 1.75%, a 44.3% drop, short of the 50% target; with the total intensity taken from the original probe the drop would be 64.6%.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/per_probe.json#/kitchen/drop_fraction",
+    "results/extension-validation.json#/recomputed/kitchen_from_pfm/removal"
+   ],
+   "display_values": [
+    "0.371",
+    "3.14%",
+    "1.75%",
+    "44.3%",
+    "50%",
+    "64.6%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The probe with the largest maximum error, uffizi at 3.53%, has only the fourth-highest C of the 6 (0.144), and removing its brightest 1% did not lower that error: the drop was -0.2%, so the error rose slightly.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/per_probe.json#/uffizi",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "3.53%",
+    "6",
+    "0.144",
+    "1%",
+    "-0.2%"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On the 6 held-out probes the channel-mean error stays under the paper's 1% average on 6 of 6 and under its 5% maximum on 6 of 6; per color channel, 16 of 18 averages are under 1% and 18 of 18 maxima are under 5%.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/decision.json#/paper_1pct_average_holds",
+    "results/extension/decision.json#/paper_5pct_holds",
+    "results/extension/per_probe.json"
+   ],
+   "display_values": [
+    "6",
+    "1%",
+    "6",
+    "5%",
+    "16",
+    "18",
+    "18",
+    "18"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "On the paper's Grace Cathedral probe, our coefficients from the gallery's current file are 31.95 to 32.10 times the author's printed output, with all 27 signs equal.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/fidelity.json#/T1_printed_grace",
+    "BASELINE_FIDELITY.md#verdict"
+   ],
+   "display_values": [
+    "31.95",
+    "32.10",
+    "27"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "53 of 81 Figure 2 values match within 0.0051: Eucalyptus Grove 27 of 27, St. Peters 26 of 27 and Grace Cathedral 0 of 27, the last from the brightness factor.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/fidelity.json#/T2_figure2",
+    "BASELINE_FIDELITY.md#verdict"
+   ],
+   "display_values": [
+    "53",
+    "81",
+    "2",
+    "0.0051",
+    "27",
+    "27",
+    "26",
+    "27",
+    "0",
+    "27"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Under our normalizer, Grace Cathedral's blue-channel average error is 1.27%, against the paper's under 1%; the paper does not define the normalizer, so we read this as a difference in setup.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/fidelity.json#/T3_errors/per_probe/grace",
+    "BASELINE_FIDELITY.md#verdict"
+   ],
+   "display_values": [
+    "1.27%",
+    "1%"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A separately written validator passed 46 of 46 checks and rejected 10 of 10 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "46",
+    "46",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A clean rerun in the same locked environment matched every compared field, with a largest float difference of 0 against a tolerance of 1e-9.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/max_abs_float_difference",
+    "results/rerun.json#/tolerances"
+   ],
+   "display_values": [
+    "0",
+    "1e-9"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "All 9 gallery probes come from one photographer and one capture method, and the analysis does not model that shared source.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#analysis-plan"
+   ],
+   "display_values": [
+    "9"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Not run: the PFM recompute for 5 of 6 held-out probes, a fresh reproduction on another machine, the paper's timing and rendering claims, and a novelty search.",
+   "label": "unrun",
+   "evidence": [
+    "results/extension-validation.json#/recomputed/kitchen_from_pfm",
+    "results/rerun.json#/environment",
+    "PROTOCOL.md#unrun"
+   ],
+   "display_values": [
+    "5",
+    "6"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "uffizi alone accounts for 9 of the 16 squared rank differences behind rho 0.543.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/per_probe.json#/uffizi",
+    "results/rerun.json#/compared"
+   ],
+   "display_values": [
+    "9",
+    "16",
+    "0.543"
+   ]
+  }
+ ]
+}

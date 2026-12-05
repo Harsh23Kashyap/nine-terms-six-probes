@@ -1,0 +1,62 @@
+{
+  "paper": {
+    "title": "An Efficient Representation for Irradiance Environment Maps",
+    "version": "SIGGRAPH 2001, DOI 10.1145/383259.383317, author-hosted PDF",
+    "url": "https://cseweb.ucsd.edu/~ravir/papers/envmap/envmap.pdf",
+    "pdf_sha256": "0ea018d0592d3b794d1af6d1053d8ecc92d7a330c1acb4dba00991f43858d1fb"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background",
+    "3 Algorithms and Results",
+    "3.1 Prefiltering",
+    "3.2 Rendering",
+    "3.3 Representation",
+    "4 Conclusions and Future Work",
+    "Acknowledgements",
+    "References"
+  ],
+  "pages_total": 4,
+  "pages_read": 4,
+  "pages_skimmed": 0,
+  "figures_total": 4,
+  "figures_inspected": [
+    "Figure 2: lighting coefficient table, page 3, inspected as a rendered image and as extracted text",
+    "Figure 3: standard against 9-coefficient irradiance maps for Grace Cathedral and Eucalyptus Grove, page 3, inspected as a rendered image"
+  ],
+  "figures_caption_only": [
+    "Figure 1: teaser rendering, page 1, caption read",
+    "Figure 4: basis functions and manual editing, page 4, caption and coefficient labels read"
+  ],
+  "code": {
+    "repo": "https://cseweb.ucsd.edu/~ravir/papers/envmap/prefilter.c (single file, no repository)",
+    "commit": "none; file sha256 4fb124e6a6fb1c8912f8ab7815c6821fdfa4b10c5a1067ea673add7848994027, header says last modified April 13, 2001",
+    "license": "none stated; private/third_party only, reimplemented for any public code",
+    "files_read": [
+      {
+        "path": "private/third_party/prefilter.c",
+        "lines": 244
+      }
+    ],
+    "line_ranges_read": "1-60 (header, globals), 100-192 (updatecoeffs and prefilter), 193-227 (tomatrix), 300-355 (author's example run and output); 244 of 355 lines"
+  },
+  "excluded": [
+    {
+      "path": "private/third_party/prefilter.c lines 61-99",
+      "reason": "prototypes, sinc helper and raw-float input reader; I/O only, not the integration path"
+    },
+    {
+      "path": "private/third_party/prefilter.c lines 228-299",
+      "reason": "argument parsing and printing"
+    }
+  ],
+  "open_questions": [
+    "Figure 2 scaling is not stated in the paper: prefilter.c says the values are multiplied by 10 for Grace Cathedral and divided by 10 for Eucalyptus Grove and St. Peters Basilica.",
+    "The error metric, maximum or average error 'as a fraction of the total intensity of the illumination', has no equation; the normalizer has to be chosen and stated before any comparison.",
+    "The paper does not say at which irradiance-map resolution or over which probes the 'average error under 1%, maximum pixel error under 5%' figures were measured; Figure 3 uses 256x256 maps of Grace Cathedral and Eucalyptus Grove.",
+    "The gallery page was updated 10/9/04 and has a 'new/' folder with re-processed EXR and latlong files; whether the current .pfm and .float.gz files match the 2001 inputs is unknown, and the author's printed Grace Cathedral output is the check.",
+    "The paper's 9% worst case is attributed to the order-2 approximation of the clamped cosine and the 'under 3% for any physical lighting' average to Basri and Jacobs; neither is derived in this paper."
+  ]
+}

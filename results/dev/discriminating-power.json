@@ -1,0 +1,60 @@
+{
+ "label": "actual local execution (development slice, before the seal)",
+ "settings": {
+  "normal_res": 128,
+  "block": 4,
+  "signal": "mean of RGB",
+  "normalizer": "sum of L dOmega"
+ },
+ "per_probe": {
+  "grace": {
+   "average": 0.00894944597813896,
+   "maximum": 0.033776187916639985,
+   "maximum_block2": 0.033805317055195586,
+   "maximum_normals256": 0.033844701705267016,
+   "resolution_shift_pp": 0.006851378862703095,
+   "concentration_1pct": 0.44225245602629676,
+   "peak_to_mean": 783.9042189588351,
+   "maximum_brightest_removed": 0.02047970733637302
+  },
+  "rnl": {
+   "average": 0.003860957543752368,
+   "maximum": 0.0135897938004197,
+   "maximum_block2": 0.01360297453776947,
+   "maximum_normals256": 0.013600678274777307,
+   "resolution_shift_pp": 0.0013180737349769572,
+   "concentration_1pct": 0.23166875518579472,
+   "peak_to_mean": 148.10731057766114,
+   "maximum_brightest_removed": 0.009296298067923234
+  },
+  "stpeters": {
+   "average": 0.005525181092052545,
+   "maximum": 0.021190473106588906,
+   "maximum_block2": 0.021197000272498847,
+   "maximum_normals256": 0.021677235663248053,
+   "resolution_shift_pp": 0.048676255665914755,
+   "concentration_1pct": 0.5241238247597101,
+   "peak_to_mean": 3050.467581711854,
+   "maximum_brightest_removed": 0.004380733593988008
+  }
+ },
+ "paper_ordering_average_lt_maximum_lt_5pct_lt_bound": {
+  "grace": true,
+  "rnl": true,
+  "stpeters": true
+ },
+ "max_resolution_shift_pp": 0.048676255665914755,
+ "resolution_floor_pp": 0.25,
+ "critical_rho_one_sided_005": {
+  "4": 1.0,
+  "5": 0.9,
+  "6": 0.828571428571
+ },
+ "exact_p_rho_1": {
+  "3": 0.16666666666666666,
+  "4": 0.041666666666666664,
+  "5": 0.008333333333333333,
+  "6": 0.001388888888888889
+ },
+ "resolves_endpoint": true
+}

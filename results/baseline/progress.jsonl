@@ -1,0 +1,3 @@
+{"probe": "grace", "t2_max_abs_diff": 24.541649341656754, "t3_pass": false, "time": "2026-12-01T23:29:19"}
+{"probe": "rnl", "t2_max_abs_diff": 0.004842641758795769, "t3_pass": true, "time": "2026-12-01T23:29:22"}
+{"probe": "stpeters", "t2_max_abs_diff": 0.027900755699230506, "t3_pass": true, "time": "2026-12-01T23:29:30"}

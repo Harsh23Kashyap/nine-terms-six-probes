@@ -1,0 +1,19 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["nine-terms-bench"],
+  "steps": [
+    {"name": "choose kitchen", "actions": [{"click": "#probe-kitchen"}], "expect": [{"text": ["#sheet-title", "kitchen"]}, {"text": ["#sheet", "44.3%"]}]},
+    {"name": "compare with campus", "actions": [{"select": ["#compare", "campus"]}], "expect": [{"text": ["#pair", "orders agree for this pair"]}]},
+    {"name": "choose uffizi", "actions": [{"click": "#probe-uffizi"}], "expect": [{"text": ["#sheet-title", "uffizi"]}, {"text": ["#sheet", "9 of the 16 squared rank differences"]}, {"text": ["#pair", "orders disagree for this pair"]}]},
+    {"name": "keyboard picks beach", "actions": [{"focus": "#probe-beach"}, {"press": "Space"}], "expect": [{"text": ["#sheet-title", "beach"]}, {"text": ["#sheet", "No claim states this probe's own values"]}]},
+    {"name": "step through then pause", "actions": [{"click": "#play"}, {"wait": 1900}, {"click": "#pause"}], "expect": [{"text": ["#playstate", "paused"]}, {"text": ["#sheet-title", "kitchen"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "#limits summary"}], "expect": [{"visible": "#limits .details-body p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#reduced-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

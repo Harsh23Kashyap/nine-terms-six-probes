@@ -1,0 +1,10 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "label": "actual local execution",
+ "outputs": [
+  "results/extension/per_probe.json",
+  "results/extension/decision.json",
+  "results/extension/progress.jsonl"
+ ]
+}

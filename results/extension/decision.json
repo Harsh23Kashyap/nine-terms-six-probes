@@ -1,0 +1,28 @@
+{
+ "n": 6,
+ "rho_concentration": 0.5428571428571429,
+ "p_concentration": 0.1486111111111111,
+ "rho_peak_to_mean": 0.1428571428571429,
+ "mechanism_probes": {
+  "galileo": 0.9009071561277291,
+  "kitchen": 0.4425853526510729
+ },
+ "mechanism_pass": false,
+ "verdict": "inconclusive",
+ "paper_5pct_holds": {
+  "beach": true,
+  "building": true,
+  "campus": true,
+  "galileo": true,
+  "kitchen": true,
+  "uffizi": true
+ },
+ "paper_1pct_average_holds": {
+  "beach": true,
+  "building": true,
+  "campus": true,
+  "galileo": true,
+  "kitchen": true,
+  "uffizi": true
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/per_probe.json": "95e4c3a1ca8312321c38a2286f00404d073c20f36bd0a895fc3650d17ea863ac",
+  "results/extension/decision.json": "fe0b8ff2ad22d8103d55afa0101bf356f44f443094e304a5d953601e9eaea768",
+  "results/extension/progress.jsonl": "dc7fc701c982f31d591770390e4d182498bd7a0db0c3718586532f3bca451120",
+  "PROTOCOL.md": "8e0305fb1777ade8e7f77b07877ed78656d006f7b494906c38c40e09331cd786",
+  "cache/datasets/debevec-light-probes/kitchen_probe.pfm": "0c1ae5e7c5b24d45d6ccbfe18e444d82b09c74da9982f3498f9d00a2e02d6531"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "13 of 13 match; changed: []"
+  },
+  {
+   "name": "held-out probe files match environment/inputs.lock.json (sha256 and bytes)",
+   "ok": true,
+   "detail": "6 of 6 match; bad: []"
+  },
+  {
+   "name": "protocol constants used here are the ones PROTOCOL.md states",
+   "ok": true,
+   "detail": "missing: []"
+  },
+  {
+   "name": "extension-run.json keeps every field of the runner's own record",
+   "ok": true
+  },
+  {
+   "name": "cohort is the 6 held-out probes of the inputs lock",
+   "ok": true,
+   "detail": "6 probes: beach, building, campus, galileo, kitchen, uffizi"
+  },
+  {
+   "name": "no development probe in the cohort",
+   "ok": true,
+   "detail": "overlap: []"
+  },
+  {
+   "name": "decision n equals the cohort size",
+   "ok": true,
+   "detail": "n = 6"
+  },
+  {
+   "name": "width of every probe matches its PFM header",
+   "ok": true,
+   "detail": "{\"beach\": 640, \"building\": 640, \"campus\": 640, \"galileo\": 1000, \"kitchen\": 640, \"uffizi\": 1500}"
+  },
+  {
+   "name": "progress log has one line per cohort probe",
+   "ok": true,
+   "detail": "6 lines"
+  },
+  {
+   "name": "progress maximum equals per_probe maximum",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drop_fraction = 1 - maximum_brightest_removed / maximum",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "removal_shift_pp = 100 |maximum - maximum_brightest_removed|",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "average <= maximum (channel mean and each channel)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "channel-mean maximum <= largest channel maximum (bound from |sum| <= sum ||)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "channel-mean average <= largest channel average",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C in [0, 1] and peak-to-mean >= 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rho(C, maximum) matches decision.json",
+   "ok": true,
+   "detail": "recomputed 0.542857142857, file 0.5428571428571429"
+  },
+  {
+   "name": "exact one-sided p matches decision.json",
+   "ok": true,
+   "detail": "recomputed 107 of 720 = 0.148611111111, file 0.1486111111111111"
+  },
+  {
+   "name": "rho(peak-to-mean, maximum) matches decision.json",
+   "ok": true,
+   "detail": "recomputed 0.142857142857, file 0.1428571428571429"
+  },
+  {
+   "name": "verdict matches the protocol rule",
+   "ok": true,
+   "detail": "recomputed inconclusive (same under the reading without the 2-probe floor for the null: True), file inconclusive"
+  },
+  {
+   "name": "mechanism probe set and drops match",
+   "ok": true,
+   "detail": "recomputed ['galileo', 'kitchen']"
+  },
+  {
+   "name": "mechanism_pass matches",
+   "ok": true,
+   "detail": "recomputed False"
+  },
+  {
+   "name": "paper 5% maximum flags match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "paper 1% average flags match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "kitchen maximum recomputed from PFM",
+   "ok": true,
+   "detail": "recomputed 0.031448421899944, file 0.031448421899946"
+  },
+  {
+   "name": "kitchen average recomputed from PFM",
+   "ok": true,
+   "detail": "recomputed 0.008814565653089, file 0.008814565653089"
+  },
+  {
+   "name": "kitchen per-channel maxima recomputed from PFM",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "kitchen peak-to-mean recomputed from PFM",
+   "ok": true,
+   "detail": "recomputed 119.839426027539, file 119.839426027539"
+  },
+  {
+   "name": "kitchen C within the bracket the 1% wording allows",
+   "ok": true,
+   "detail": "bracket [0.370372988302, 0.370576899702], file 0.370576899702, equal to 1e-9 under: ['with crossing pixel']"
+  },
+  {
+   "name": "kitchen maximum with brightest 1% removed recomputed (same set as C)",
+   "ok": true,
+   "detail": "file 0.017529811003039; recomputed {\"with crossing pixel\": {\"maximum_T_of_modified\": 0.017529811003032796, \"maximum_T_of_original\": 0.011145155810803595}, \"without crossing pixel\": {\"maximum_T_of_modified\": 0.01753189963384049, \"maximum_T_of_original\": 0.011150013496833002}}; matched: ['with crossing pixel, maximum_T_of_modified']"
+  },
+  {
+   "name": "reported: rho 0.543, p 0.149, 107 of 720",
+   "ok": true,
+   "detail": "S = 16, hits 107"
+  },
+  {
+   "name": "reported: rho for peak-to-mean 0.143",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: critical rho at n = 6 is 0.8286",
+   "ok": true,
+   "detail": "0.828571"
+  },
+  {
+   "name": "reported: two swaps: n = 5 rho 0.8 p 0.0667, n = 6 rho 0.8857 p 0.0167",
+   "ok": true,
+   "detail": "p5 0.0667, p6 0.0167"
+  },
+  {
+   "name": "reported: 2 of 6 probes with C >= 0.3 (galileo, kitchen)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: galileo 90.1%, 3.33% to 0.33%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: kitchen 44.3%, 3.14% to 1.75%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: 1 of 2 reached the 50% target",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: moves of 3.00 and 1.39 points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: average under 1% on 6 of 6, galileo highest at 0.996%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: maximum under 5% on 6 of 6, uffizi highest at 3.53%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: 16 of 18 channel averages under 1%; galileo blue 1.09%, kitchen blue 1.05% over",
+   "ok": true,
+   "detail": "over: [('galileo', 2), ('kitchen', 2)]"
+  },
+  {
+   "name": "reported: 18 of 18 channel maxima under 5%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: lowest 9-term irradiance positive on 18 of 18, smallest 0.00088 of T (building blue)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: drop fractions under C 0.3: beach 14.4, building 7.0, campus 4.9, uffizi -0.2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reported: uffizi C 0.144, rank 3 of 6 on C, rank 6 of 6 on error",
+   "ok": true,
+   "detail": "ranks 3, 6"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: two probes' maximum errors swapped (beach, uffizi)",
+   "rejected": true,
+   "failed_checks": [
+    "progress maximum equals per_probe maximum",
+    "drop_fraction = 1 - maximum_brightest_removed / maximum",
+    "removal_shift_pp = 100 |maximum - maximum_brightest_removed|",
+    "channel-mean maximum <= largest channel maximum (bound from |sum| <= sum ||)",
+    "rho(C, maximum) matches decision.json",
+    "exact one-sided p matches decision.json"
+   ]
+  },
+  {
+   "name": "reorder: two probe rows swapped (galileo, kitchen)",
+   "rejected": true,
+   "failed_checks": [
+    "width of every probe matches its PFM header",
+    "progress maximum equals per_probe maximum",
+    "mechanism probe set and drops match",
+    "kitchen maximum recomputed from PFM",
+    "kitchen average recomputed from PFM",
+    "kitchen per-channel maxima recomputed from PFM"
+   ]
+  },
+  {
+   "name": "score change: kitchen maximum error +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "progress maximum equals per_probe maximum",
+    "drop_fraction = 1 - maximum_brightest_removed / maximum",
+    "removal_shift_pp = 100 |maximum - maximum_brightest_removed|",
+    "kitchen maximum recomputed from PFM"
+   ]
+  },
+  {
+   "name": "score change: rho in decision.json +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "rho(C, maximum) matches decision.json"
+   ]
+  },
+  {
+   "name": "membership change: a probe dropped (campus)",
+   "rejected": true,
+   "failed_checks": [
+    "cohort is the 6 held-out probes of the inputs lock",
+    "decision n equals the cohort size",
+    "progress log has one line per cohort probe",
+    "rho(C, maximum) matches decision.json",
+    "exact one-sided p matches decision.json",
+    "rho(peak-to-mean, maximum) matches decision.json"
+   ]
+  },
+  {
+   "name": "membership change: a development probe added (grace)",
+   "rejected": true,
+   "failed_checks": [
+    "cohort is the 6 held-out probes of the inputs lock",
+    "no development probe in the cohort",
+    "decision n equals the cohort size",
+    "width of every probe matches its PFM header",
+    "progress log has one line per cohort probe",
+    "progress maximum equals per_probe maximum"
+   ]
+  },
+  {
+   "name": "label flip: verdict inconclusive to supported",
+   "rejected": true,
+   "failed_checks": [
+    "verdict matches the protocol rule"
+   ]
+  },
+  {
+   "name": "label flip: mechanism_pass flipped",
+   "rejected": true,
+   "failed_checks": [
+    "mechanism_pass matches"
+   ]
+  },
+  {
+   "name": "label flip: uffizi 5% flag flipped",
+   "rejected": true,
+   "failed_checks": [
+    "paper 5% maximum flags match"
+   ]
+  },
+  {
+   "name": "membership change: beach C moved over 0.3",
+   "rejected": true,
+   "failed_checks": [
+    "rho(C, maximum) matches decision.json",
+    "exact one-sided p matches decision.json",
+    "mechanism probe set and drops match"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.5428571428571429,
+  "rho_concentration": 0.5428571428571429,
+  "p_concentration": 0.1486111111111111,
+  "orders_at_least_as_extreme": 107,
+  "orders_total": 720,
+  "rho_peak_to_mean": 0.1428571428571429,
+  "verdict": "inconclusive",
+  "mechanism_probes": [
+   "galileo",
+   "kitchen"
+  ],
+  "mechanism_pass": false,
+  "kitchen_from_pfm": {
+   "width": 640,
+   "average": 0.008814565653089405,
+   "maximum": 0.03144842189994398,
+   "rgb_maximum": [
+    0.02676542647282766,
+    0.03199536580987869,
+    0.03555670052971197
+   ],
+   "concentration": {
+    "with crossing pixel": 0.37057689970221597,
+    "without crossing pixel": 0.37037298830159787
+   },
+   "peak_to_mean": 119.83942602753933,
+   "removal": {
+    "with crossing pixel": {
+     "maximum_T_of_modified": 0.017529811003032796,
+     "maximum_T_of_original": 0.011145155810803595
+    },
+    "without crossing pixel": {
+     "maximum_T_of_modified": 0.01753189963384049,
+     "maximum_T_of_original": 0.011150013496833002
+    }
+   }
+  }
+ }
+}

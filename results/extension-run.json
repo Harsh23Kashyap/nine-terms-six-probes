@@ -1,0 +1,20 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/with_receipt.py ./results/receipt-run_extension.json.gz -- /usr/bin/env -i PATH=/usr/bin:/bin ./environment/.venv/bin/python scripts/run_extension.py",
+ "started": "2026-12-01T23:39:43+0530",
+ "finished": "2026-12-01T23:45:31+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/per_probe.json",
+  "results/extension/decision.json",
+  "results/extension/progress.jsonl"
+ ],
+ "receipts": 1,
+ "receipt_files": [
+  "results/receipt-run_extension.json.gz"
+ ],
+ "receipt_seconds": 25.88,
+ "label": "actual local execution",
+ "timing_note": "started is the launch time; the job waited for a free heavy-job slot, so the run itself is the last 25.88 s by the receipt (first progress line 23:45:08)",
+ "runner_record": "results/extension-run.runner.json"
+}

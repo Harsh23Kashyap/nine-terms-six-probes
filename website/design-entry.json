@@ -1,0 +1,9 @@
+{
+ "slug": "study-095",
+ "institution": "University of California San Diego",
+ "area": "computer graphics: spherical-harmonic irradiance environment maps",
+ "accent": "#4774c2",
+ "type_pairing": "Palatino headings and text / Avenir Next labels and controls / Menlo coefficient names, probe names and figures (system stacks)",
+ "archetype": "light-meter reading split: question, the paper's report and our finding beside one saved probe's removal reading, then the paper half beside our half under setting-named headings, then a probe bench with probe list, evidence sheet, compare picker, step-through and export around one six-probe rank-crossing chart, then closed disclosures",
+ "signature": "nine-term band triangle: the 9 spherical-harmonic coefficients drawn as rows of 1, 3 and 5 cells for bands 0 to 2, used as the site mark and the method figure; plus a rank-crossing chart of C against the 9-term maximum error"
+}

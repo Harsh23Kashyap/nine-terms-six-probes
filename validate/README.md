@@ -1,0 +1,4 @@
+# validate
+
+- `validate_extension.py`: the separate validator, written from PROTOCOL.md, the paper's Eq. 3, 10 and 13 and the raw outputs. It imports nothing from src/ or scripts/, recomputes rho, p and the verdict, recomputes kitchen from its PFM file and must reject 10 planted corruptions. It writes in exclusive mode, so point it at a new file: `VALIDATION_OUT="$(mktemp -d)/extension-validation.json" environment/.venv/bin/python -B validate/validate_extension.py`. Expected: `passed True: 46 of 46 checks, 10 of 10 corruptions rejected`.
+- `compare_rerun.py`: compares the clean rerun in results/rerun/pkg with the first run under the PROTOCOL.md rerun rules (floats within 1e-9; verdict, rank orders, counts and keys exact) and writes results/rerun.json. Its `load` and `walk` functions also compare a fresh reproduction; codex-tasks.json has that command.

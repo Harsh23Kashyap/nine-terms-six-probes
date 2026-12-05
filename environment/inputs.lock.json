@@ -1,0 +1,56 @@
+{
+ "source_page": "https://www.pauldebevec.com/Probes/",
+ "page_note": "page says 'Updated 10/9/04'; Images Copyright 1998, 1999 Paul Debevec; local use only, not redistributed",
+ "fetched": "2026-12-01",
+ "cache_dir": "cache/datasets/debevec-light-probes (shared cache, outside the package)",
+ "dev": {
+  "grace_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/grace_probe.pfm",
+   "sha256": "07953cabc1254ad403719120e50f4bb5dc6f847488429d3d05d49deb08b89db8",
+   "bytes": 12000023
+  },
+  "rnl_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/rnl_probe.pfm",
+   "sha256": "d52b30e5ba43902a5b720f773cfcdb84839c8192791116bff558362788f3f91f",
+   "bytes": 9720021
+  },
+  "stpeters_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/stpeters_probe.pfm",
+   "sha256": "75b6bd691d3647af8e2addf51e99413f9868f359a576a4a3b315cbe7e789e74d",
+   "bytes": 27000023
+  }
+ },
+ "heldout": {
+  "beach_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/beach_probe.pfm",
+   "sha256": "64acf9505e2bbc7d0442703d53dd8a5ff0d2220691f26baba2a369a4a2a07490",
+   "bytes": 4915221
+  },
+  "building_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/building_probe.pfm",
+   "sha256": "0def34c10fe58ea119582a7d5b15873fb045a88ed62f9a9eeaee0af6d7ba0a2b",
+   "bytes": 4915221
+  },
+  "campus_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/campus_probe.pfm",
+   "sha256": "7e69592625d72f8778bf4aabc55d99d4b60600cd0bf7cd4ca81083716bb0f006",
+   "bytes": 4915221
+  },
+  "galileo_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/galileo_probe.pfm",
+   "sha256": "c0aaf639e3d879a4bbf754bf8aa3f6ab756194cae6c76cc3d04de306ef795474",
+   "bytes": 12000023
+  },
+  "kitchen_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/kitchen_probe.pfm",
+   "sha256": "0c1ae5e7c5b24d45d6ccbfe18e444d82b09c74da9982f3498f9d00a2e02d6531",
+   "bytes": 4915221
+  },
+  "uffizi_probe.pfm": {
+   "url": "https://www.pauldebevec.com/Probes/uffizi_probe.pfm",
+   "sha256": "e14d680c6a13fdb761d5778db8b3639f333c2e9dc1188bfb3365d8afc1382927",
+   "bytes": 27000023
+  }
+ },
+ "heldout_note": "downloaded and hashed before the seal; bytes never decoded or opened before the seal"
+}

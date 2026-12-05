@@ -1,0 +1,35 @@
+{
+ "label": "clean rerun",
+ "environment": "the locked environment/.venv (uv.lock: Python 3.12.13, numpy 2.3.5, pytest 8.4.2), no new build; env -i with only PATH and the two path variables; bytecode off (-B and PYTHONDONTWRITEBYTECODE=1), user site off, pytest cache off (-p no:cacheprovider); the 13 sealed files and results/freeze.json copied into results/rerun/pkg, whose runner checked the seal and the 6 input hashes before running; no __pycache__ or .pytest_cache was created",
+ "commands": [
+  "python3 copy of every file in results/freeze.json plus the seal into results/rerun/pkg (shutil.copy2)",
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PRT_TOOLKIT=../../toolkit PROBE_CACHE=../../cache/datasets/debevec-light-probes ./environment/.venv/bin/python -B ./results/rerun/pkg/scripts/with_receipt.py ./results/rerun/receipt-rerun_extension.json.gz -- /usr/bin/env -i PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PRT_TOOLKIT=../../toolkit PROBE_CACHE=../../cache/datasets/debevec-light-probes ./environment/.venv/bin/python -B scripts/run_extension.py",
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i PATH=/usr/bin:/bin PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 ./environment/.venv/bin/python -B -m pytest -q -p no:cacheprovider --rootdir ./results/rerun/pkg ./results/rerun/pkg/tests",
+  "./environment/.venv/bin/python -B validate/compare_rerun.py"
+ ],
+ "rerun_dir": "results/rerun/pkg/results/extension",
+ "started": "2026-12-01T23:53:30+0530",
+ "finished": "2026-12-01T23:53:55+0530",
+ "receipt": "results/rerun/receipt-rerun_extension.json.gz",
+ "receipt_seconds": 24.594,
+ "receipt_returncode": 0,
+ "tests": "11 passed in 0.35s",
+ "compared": [
+  "per_probe.json: every field of all 6 probes (C, peak-to-mean, averages, maxima, per-channel values, removal maximum, drop fraction, shift)",
+  "decision.json: n, rho for C and for peak-to-mean, exact p, mechanism probes and drops, mechanism_pass, verdict, both paper-threshold flag sets",
+  "progress.jsonl: probe order and maxima",
+  "rank orders of C, peak-to-mean, maximum, average and drop fraction across the 6 probes",
+  "extension-run.json written by the runner: ran, exit_code, label, outputs"
+ ],
+ "excluded_fields": [
+  "progress.jsonl time",
+  "run timings (receipt seconds are reported, not compared)"
+ ],
+ "tolerances": {
+  "floats": "1e-9 absolute (PROTOCOL.md, Rerun tolerance)",
+  "verdict, rank orders, counts, booleans, probe and key sets": "exact"
+ },
+ "max_abs_float_difference": 0.0,
+ "matched": true,
+ "differences": []
+}
