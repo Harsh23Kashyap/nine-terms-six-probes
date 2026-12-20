@@ -79,8 +79,9 @@ function hero(data: Study): HTMLElement {
   for (const v of [cValue, before, after, drop]) if (!c5.text.includes(v)) throw new Error("C5 display values out of step with its text");
   const fact = (label: string, value: string) => el("div", { class: "fact" }, el("dt", {}, label), el("dd", {}, value));
   return el("section", { class: "hero", "aria-labelledby": "question" },
-    el("h1", { id: "question" }, copy.question),
+    el("h1", { id: "question" }, "Compact lighting under unfamiliar probes"),
     el("div", { class: "hero-text" },
+      el("details", { class: "study-question" }, el("summary", {}, "Read the full question"), el("p", {}, copy.question)),
       el("div", { class: "result-block" }, el("h2", { class: "block-h" }, copy.paperHeading), el("p", {}, copy.paperText)),
       el("div", { class: "result-block ours" },
         el("h2", { class: "block-h" }, copy.oursHeading),
